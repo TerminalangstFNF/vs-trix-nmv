@@ -1,0 +1,105 @@
+{
+    "storyName": "",
+    "difficulties": "Hard",
+    "hideFreeplay": false,
+    "weekBackground": "stage",
+    "weekBefore": "tutorial",
+    "startUnlocked": true,
+    "weekCharacters": [
+        "bf", "bf", "bf"
+    ],
+    "songs": [
+        [
+			"limited",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"compelled",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"grunge",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"blurred",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"redemption",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"impatience",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"slx8",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"solar",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"admire",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		],
+        [
+			"rigged",
+			"idk",
+			[
+				175,
+                175,
+                175
+			]
+		]
+    ],
+    "hideStoryMode": false,
+	"weekName": "VS. Trix Songs"
+}
